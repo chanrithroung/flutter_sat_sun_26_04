@@ -32,9 +32,7 @@ class MyApp extends StatelessWidget {
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              MyTextWidget(price: 40),
-              MyTextWidget(price: 50),
-              MyTextWidget(price: 60),
+              MyTextWidget(text: "Flutter App", color: Colors.blue, fontSize: 22, fontWeight: 600)
             ],
           ),
         )
